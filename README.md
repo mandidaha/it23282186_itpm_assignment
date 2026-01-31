@@ -18,7 +18,7 @@ Automated testing of SwiftTranslator (Singlish to Sinhala) using Playwright.
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/mandidaha/IT23282186_ITPM_Assignment_01.git
+git clone https://github.com/mandidaha/it23282186_itpm_assignment.git
 cd IT23282186_ITPM_Assignment_01
 ```
 
@@ -51,4 +51,4 @@ npx playwright show-report
 ## Student Information
 - **ID:** IT23282186
 - **Course:** IT3040 – ITPM
-- **Repository:** https://github.com/mandidaha/IT23282186_ITPM_Assignment_01.git
+- **Repository:** https://github.com/mandidaha/it23282186_itpm_assignment.git
